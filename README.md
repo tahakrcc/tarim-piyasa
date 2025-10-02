@@ -189,8 +189,8 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için `LICENSE` dosy
 
 ## 📞 İletişim
 
-- **Geliştirici**: [Adınız]
-- **E-posta**: [email@example.com]
+- **Geliştirici**: [Tk]
+- **E-posta**: [taha7krc@gmail.com]
 - **Proje Linki**: [https://github.com/kullanici/tarim-piyasa](https://github.com/kullanici/tarim-piyasa)
 
 ## 🙏 Teşekkürler
